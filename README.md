@@ -1,7 +1,7 @@
 <!-- 提示教練自動產生的目錄 -->
 # 程式設計與實習（一）：小鎮電玩店（三小時實作）
 
-網站（可直接執行）：[https://yang0906701817-cmyk.github.io/20261215/](https://yang0906701817-cmyk.github.io/20261215/)
+網站（可直接執行）：[https://yang0906701817-cmyk.github.io/arcade-town/](https://yang0906701817-cmyk.github.io/arcade-town/)
 
 ## 作業筆記（依上課日期）
 
